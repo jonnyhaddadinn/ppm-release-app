@@ -27,7 +27,7 @@ export default async function OrdersPage({ searchParams }) {
           <ul className="chips">
             {filters.map((f) => {
               const active = f.value === status;
-              const href = f.value ? `/orders?status=${encodeURIComponent(f.value)}` : '/orders';
+              const href = f.value ? `/orders?status=${encodeURIComponent(f.value)}` : '/orders?status=all';
               return (
                 <li key={f.label}>
                   <Link href={href} className={active ? 'chip chip-active' : 'chip'} aria-current={active ? 'page' : undefined}>
