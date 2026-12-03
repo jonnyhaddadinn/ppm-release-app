@@ -41,7 +41,7 @@ export async function releaseOrder(formData) {
 
     if (!order) outcome = 'not_found';
     else if (order.order_status !== 'Planned') outcome = 'not_planned';
-    else if (order.routing_status !== 'Released') outcome = 'routing';
+    else if (order.routing_status !== 'Approved') outcome = 'routing';
     else if (emps.length === 0) outcome = 'employee';
     else {
       // Material check: lock the component rows, then compare required vs available
