@@ -58,7 +58,7 @@ export default async function OrderPage({ params, searchParams }) {
 
   return (
     <>
-      <p><Link href="/orders" className="target-link">← Back to production orders</Link></p>
+      <p><Link href="/orders?status=all" className="target-link">← Back to production orders</Link></p>
 
       {justReleased && (
         <div className="banner banner-success" role="status">
